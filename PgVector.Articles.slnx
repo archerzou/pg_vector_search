@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PgVector.Articles.AppHost/PgVector.Articles.AppHost.csproj" />
+  <Project Path="PgVector.Articles.ServiceDefaults/PgVector.Articles.ServiceDefaults.csproj" />
+  <Project Path="PgVector.Articles/PgVector.Articles.csproj" />
+</Solution>

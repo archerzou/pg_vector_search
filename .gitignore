@@ -1,0 +1,33 @@
+# Build outputs
+bin/
+obj/
+
+# .NET
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio
+.vs/
+*.rsuser
+
+# Rider / IntelliJ
+.idea/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+appsettings.*.local.json
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
